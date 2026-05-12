@@ -1,0 +1,13 @@
+{
+    "name": "agent-skills",
+    "owner": {
+        "name": "yetmzln"
+    },
+    "plugins": [
+        {
+            "name": "agent-skills",
+            "source": "./plugins/agent-skills",
+            "description": "a basic set of skills for software development"
+        }
+    ]
+}
